@@ -14,16 +14,11 @@
 * [Help Command](https://github.com/Kaktushose/jda-commands/wiki/Help-Command)
 * [Dependency Injection](https://github.com/Kaktushose/jda-commands/wiki/Dependency-Injection)
 
-### Basic Configuration
+### Configuration
 
-* [Basic Settings]()
-* [Custom Guild Prefix]()
-* [Blacklist Channels and Users]()
-* [Config File]()
-
-### Advanced Configuration
-
-* [Overview]()
+* [CommandSettings](https://github.com/Kaktushose/jda-commands/wiki/CommandSettings)
+* [Config File](https://github.com/Kaktushose/jda-commands/wiki/Config-File)
+* [Custom Implementations](https://github.com/Kaktushose/jda-commands/wiki/Custom-Implementations)
 
 
 
