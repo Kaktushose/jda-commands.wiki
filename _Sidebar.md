@@ -1,0 +1,31 @@
+[Home](https://github.com/Kaktushose/jda-commands/wiki)
+
+### Getting Started
+
+* [Setup](https://github.com/Kaktushose/jda-commands/wiki/Setup)
+* [Quick Start](https://github.com/Kaktushose/jda-commands/wiki/Quick-Start)
+
+### Writing Commands
+
+* [Overview](https://github.com/Kaktushose/jda-commands/wiki/Overview)
+* [Argument Parsing](https://github.com/Kaktushose/jda-commands/wiki/Argument-Parsing)
+* [Parameter Options](https://github.com/Kaktushose/jda-commands/wiki/Parameter-Options)
+* [Permissions](https://github.com/Kaktushose/jda-commands/wiki/Permissions)
+* [Help Command](https://github.com/Kaktushose/jda-commands/wiki/Help-Command)
+* [Dependency Injection](https://github.com/Kaktushose/jda-commands/wiki/Dependency-Injection)
+
+### Basic Configuration
+
+* [Basic Settings]()
+* [Custom Guild Prefix]()
+* [Blacklist Channels and Users]()
+* [Config File]()
+
+### Advanced Configuration
+
+* [Overview]()
+
+
+
+
+
