@@ -18,7 +18,7 @@
 
 * [CommandSettings](https://github.com/Kaktushose/jda-commands/wiki/CommandSettings)
 * [Config File](https://github.com/Kaktushose/jda-commands/wiki/Config-File)
-* [Custom Implementations](https://github.com/Kaktushose/jda-commands/wiki/Custom-Implementations)
+* [Own Implementations](https://github.com/Kaktushose/jda-commands/wiki/Own-Implementations)
 
 
 

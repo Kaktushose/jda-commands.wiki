@@ -11,7 +11,7 @@ JDACommandsBuilder.startDefault(jdaInstance);
 Of course you can also use your own settings:
 
 ```java                                                                                 
-JDACommandsBuilder.startDefault(jdaInstance,
+JDACommandsBuilder.start(jdaInstance,
                                 "!",  // prefix
                                 true, // ignore bots
                                 true, // ignore label case
@@ -21,7 +21,7 @@ JDACommandsBuilder.startDefault(jdaInstance,
 You can also access all settings after startup:
 
 ```java
-JDACommands jdaCommands = JDACommandsBuilder.startDefault(jdaInstance, "!");
+JDACommands jdaCommands = JDACommandsBuilder.start(jdaInstance, "!");
 jdaCommands.getSettings().setPrefix("?");
 ```
 

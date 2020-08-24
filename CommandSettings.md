@@ -1,0 +1,75 @@
+# CommandSettings
+
+The [`CommandSettings`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/CommandSettings.html) class provides a basic level of configuration. All the settings can be changed at runtime. 
+
+You can either pass an instance of [`CommandSettings`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/CommandSettings.html) to the [`JDACommandsBuilder`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/JDACommandsBuilder.html)... 
+
+```java
+commandSettings.setPrefix("!")
+        .setIgnoreBots(true)
+        .setIgnoreLabelCase(true)
+        .setBotMentionPrefix(true);
+       
+
+jdaCommands = jdaCommandsBuilder.setSettings(commandSettings).build();
+```
+
+... or you can just pass the most basic settings to the static bootstrap method [`JDACommandsBuilder#start`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/JDACommandsBuilder.html#start-net.dv8tion.jda.api.JDA-java.lang.String-boolean-boolean-boolean-).
+
+```java                                                                                 
+jdaCommands = jdaJDACommandsBuilder.start(jdaInstance,
+        "!",  // prefix
+        true, // ignore bots
+        true, // ignore label case
+        true);// use bot mention as prefix
+```
+
+
+The [`CommandSettings`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/CommandSettings.html) instance can be accessed later on by calling 
+
+```java
+jdaCommands.getSettings();
+```
+
+
+## Global Prefix
+
+The global prefix is the default prefix that is used if no guild specific prefix is available. The default value is `!`. If you try to add `null` as a prefix, `!` will also be the fallback used to prevent errors.
+
+## Ignore Bots
+
+This indicates whether bot accounts should be able to invoke commands or not. This should always be true in order to prevent deadlocks and thus this is active by default.
+
+## Label Ignore Case
+
+This indicates whether the case of a label should be ignored or not. For instance, if this is active, inputs `FOO`, `fOO`, `FoO` and so on will all match the label `foo`. This is active by default. 
+
+## Bot Mention Prefix
+
+This indicates whether a bot mention should be a valid prefix or not. For instance, if this is active, `@BotMention foo` will work as well as `!foo`. This is active by default. 
+
+## Custom Guild Prefixes
+
+Custom guild prefixes are prefixes that will only work on a specific guild. They will override the default prefix. Again, if you try to add `null` as a prefix, `!` will be used as fallback in order to prevent errors. 
+
+## User & Member Blacklist
+
+This should be self explaining. Muted users cannot execute any commands and inside a muted channel no commands can be executed at all. However, these settings work a bit differently then the other settings. Via the [`CommandSettings`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/CommandSettings.html) you only access a mutable Set that can then be modified to mute or unmute users or channels. For example to unmute all users you just clear the Set.
+
+```java
+commandSettings.getMutedUsers().clear();
+```
+
+## Help Labels
+
+The default help label is `help`. Similiar to the blacklists, the help label can only be changed by modifying the Set directly. For example, to replace the default help label with your own help label, you would need to do this:
+
+```java
+commandSettings.getHelpLabels().clear();
+
+commandSettings.getHelpLabels().add("myOwnHelpLabel");
+```
+
+## Permissions
+
+The CommandSettings are also used to manage permissions. See the [Permissions Wiki Page](https://github.com/Kaktushose/jda-commands/wiki/Permissions) for more information about it. 
