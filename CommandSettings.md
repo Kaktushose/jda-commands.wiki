@@ -14,7 +14,7 @@ commandSettings.setPrefix("!")
 jdaCommands = jdaCommandsBuilder.setSettings(commandSettings).build();
 ```
 
-... or you can just pass the most basic settings to the static bootstrap method [`JDACommandsBuilder#start`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/JDACommandsBuilder.html#start-net.dv8tion.jda.api.JDA-java.lang.String-boolean-boolean-boolean-).
+...or you can just pass the most basic settings to the static bootstrap method [`JDACommandsBuilder#start`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/JDACommandsBuilder.html#start-net.dv8tion.jda.api.JDA-java.lang.String-boolean-boolean-boolean-).
 
 ```java                                                                                 
 jdaCommands = jdaJDACommandsBuilder.start(jdaInstance,

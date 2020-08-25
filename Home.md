@@ -13,3 +13,5 @@ To use this framework Java 8+ is required. You should also have a basic understa
 [Quick Start](https://github.com/Kaktushose/jda-commands/wiki/Quick-Start)
 
 [Basic Command Structure](https://github.com/Kaktushose/jda-commands/wiki/Overview#command-structure)
+
+[Command Settings](https://github.com/Kaktushose/jda-commands/wiki/Overview#CommandSettings)
