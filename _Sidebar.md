@@ -17,9 +17,12 @@
 ### Configuration
 
 * [CommandSettings](https://github.com/Kaktushose/jda-commands/wiki/CommandSettings)
-* [Config File](https://github.com/Kaktushose/jda-commands/wiki/Config-File)
+* [i18n](https://github.com/Kaktushose/jda-commands/wiki/i18n)
 * [Advanced Configuration](https://github.com/Kaktushose/jda-commands/wiki/Advanced-Configuration)
 
+### Util
+
+* [Automatic Command Documentation](https://github.com/Kaktushose/jda-commands/wiki/Auto-Docs)
 
 
 
