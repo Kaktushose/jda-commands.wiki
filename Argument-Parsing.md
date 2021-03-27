@@ -24,7 +24,7 @@ For example, let's say you are writing a ban command with the following syntax: 
 public class BanCommand {
 
     @Command("ban")
-    public void ban(CommandEvent event, Member member, Integer delDays, String reason) {
+    public void ban(CommandEvent event, Member member, int delDays, String reason) {
        member.ban(delDays, reason).queue();
     }
 

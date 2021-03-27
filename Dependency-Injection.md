@@ -18,10 +18,10 @@ public class Foo {
 
 ## Provide Dependencies
 
-Now you have to make the dependencies available for the framework in order to make them injectable. Therefore you will need a class that implements the [`Provider`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/api/Provider.html) Interface. Inside that class you can then define getter methods which must also be annotated with [`@Produces`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/annotations/Produces.html).
+Now you have to make the dependencies available for the framework in order to make them injectable. Inside any class you can define getter methods which must  be annotated with [`@Produces`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/annotations/Produces.html).
 
 ```java
-public class BarProvider implements Provider {
+public class BarProvider {
 
     @Produces
     public Bar getBarDependency() {

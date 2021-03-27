@@ -46,6 +46,16 @@ The returned Map is mutable and any changes will be applied respectively.
 
 The prefix is what the bot will listen to. Except for `null` any values are allowed.
 
+## Prefix Aliases
+
+You can also define a set of alternative prefixes that the bot will listen to as well. Via the [`CommandSettings`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/CommandSettings.html) you only access a mutable Set that can then be modified to add or remove prefix aliases.   
+
+```java
+commandSettings.getPrefixAliases().add("AVeryFancyPrefix");
+```
+
+Please note that only the default prefix will be used for any help message generation.
+
 ## Ignore Bots
 
 This indicates whether bot accounts should be able to invoke commands or not. This should always be true in order to prevent deadlocks and thus this is active by default.
