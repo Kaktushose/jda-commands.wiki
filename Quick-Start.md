@@ -2,30 +2,19 @@ After the [Setup](https://github.com/Kaktushose/jda-commands/wiki/Setup) is done
 
 ## Starting the Framework
 
-The easiest way to start the framework looks like this: 
+Start the framework by calling:
 
 ```java
-JDACommandsBuilder.startDefault(jdaInstance);
+JDACommands.start(jdaInstance);
 ```
 
-Of course you can also use your own settings:
-
-```java                                                                                 
-JDACommandsBuilder.start(jdaInstance,
-                                "!",  // prefix
-                                true, // ignore bots
-                                true, // ignore label case
-                                true);// use bot mention as prefix
-```
-
-You can also access all settings after startup:
+You can also specify package(s) to exclusively scan:
 
 ```java
-JDACommands jdaCommands = JDACommandsBuilder.start(jdaInstance, "!");
-jdaCommands.getSettings().setPrefix("?");
+JDACommands.start(jdaInstance, "com.example.bot.commands");
 ```
 
-## Making a simple PingPong Command 
+## Making a simple PingPong Command
 
 This command will simply listen to `!ping` and will response with `Pong!`.
 
@@ -33,7 +22,7 @@ This command will simply listen to `!ping` and will response with `Pong!`.
 @CommandController
 public class PingCommand {
 
-    @Command("ping")
+    @Command(value="ping")
     public void onPing(CommandEvent event) {
         event.reply("Pong!");
     }
@@ -41,24 +30,32 @@ public class PingCommand {
 }
 ```
 
-## Making a Greet Command 
+## Making a Ban Command
 
-This command is a little bit more advanced and will listen to `!greet @Member` whereas the Member is optional. if no member is given, the bot will simply reply with `Hello World`, otherwise with `Hello @Member`.
+This is a more advanced command. Our ban command needs to match some requirements:
+
+- the executor needs the `BAN_MEMBERS` permission
+- members that have the role `admin` may not be banned
+- specify the history of messages, in days, that will be deleted. This value may not be greater than 7
+- optional: pass a reason
 
 ```java
 @CommandController
-public class GreetCommand {
+@Permission("BAN_MEMBERS")
+public class BanCommand {
 
-    @Command("greet")
-    public void onGreet(CommandEvent event, @Optional Member member) {
-        event.reply("Hello %s!", member == null ? "World" : member.getAsMention());
+    @Command(value="ban")
+    public void ban(CommandEvent event, @NotRole("admin") Member member, @Max(7) int delDays, @Optional @Concat String reason) {
+      event.getGuild().ban(member, delDays, reason).queue();
+      event.reply("%s got banned for reason %s", member.getAsMention(), reason);
     }
-
 }
 ```
-As you can see, no argument validation or parsing is needed. All this happens automatically in the background. This kind of argument parsing supports any primitve data types as well as the JDA entities `Member, User, TextChannel and Role`. The JDA entities can be parsed by a mention, the name or the id of the entity. 
 
-If you don't want to use this feature, simply use a String array after the CommandEvent parameter.   
+As seen above, JDA-Commands makes it possible to focus only on the business logic inside your command classes. All other chores like permission checks, argument parsing and validation, cooldowns, etc. are dealt with on the site of the framework.
+
+If you don't want to use the argument parsing and validation, simply use a String array after the CommandEvent parameter.
+
 ```java
 @Command("label")
 public void foo(CommandEvent event, String[] args) {...}

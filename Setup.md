@@ -1,28 +1,45 @@
 ## Prerequisites
 
-In order to use this framework you will need the following things:
+In order to use this framework you will need the following things up and running:
 
-1. Java 8+ 
-2. [JDA 4.2.0_191](https://github.com/DV8FromTheWorld/JDA)
+1. Java 8+
+2. [JDA 4.4.x](https://github.com/DV8FromTheWorld/JDA#download)
 3. SLF4J Implementation _not mandatory but recommended_
-
 
 ## Add the framework to your project
 
-You can either download the jar file directly [here](https://github.com/Kaktushose/jda-commands/releases/tag/v.1.0.0) and add it to your project manually by doing the following steps:
+You can download the latest version [here](https://github.com/Kaktushose/jda-commands/releases/latest).
 
-1. Create a new directory in your project folder
-2. Copy the jar-file into it
-3. Eclipse: Right-click the jar: Build Path -> Add To Build Path
-   IntelliJ: Right-click the jar: Add As Library
+### Maven
 
-Or you can use Maven
+```xml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+```
 
 ```xml
 <dependency>
-  <groupId>com.github.kaktushose</groupId>
-  <artifactId>jda-commands</artifactId>
-  <version>1.1.0</version>
+    <groupId>com.github.Kaktushose</groupId>
+    <artifactId>jda-commands</artifactId>
+    <version>VERSION</version>
 </dependency>
 ```
- 
+
+### Gradle
+
+```groovy
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+```groovy
+dependencies {
+    implementation 'com.github.Kaktushose:jda-commands:VERSION'
+}
+```

@@ -2,28 +2,27 @@
 
 ### Getting Started
 
-* [Setup](https://github.com/Kaktushose/jda-commands/wiki/Setup)
-* [Quick Start](https://github.com/Kaktushose/jda-commands/wiki/Quick-Start)
+- [Setup](https://github.com/Kaktushose/jda-commands/wiki/Setup)
+- [Quick Start](https://github.com/Kaktushose/jda-commands/wiki/Quick-Start)
 
 ### Writing Commands
 
-* [Overview](https://github.com/Kaktushose/jda-commands/wiki/Overview)
-* [Argument Parsing](https://github.com/Kaktushose/jda-commands/wiki/Argument-Parsing)
-* [Parameter Options](https://github.com/Kaktushose/jda-commands/wiki/Parameter-Options)
-* [Permissions](https://github.com/Kaktushose/jda-commands/wiki/Permissions)
-* [Help Command](https://github.com/Kaktushose/jda-commands/wiki/Help-Command)
-* [Dependency Injection](https://github.com/Kaktushose/jda-commands/wiki/Dependency-Injection)
+- [Basic Command Structure](https://github.com/Kaktushose/jda-commands/wiki/Command-Structure)
+- [Super and Sub Commands](https://github.com/Kaktushose/jda-commands/wiki/Super-Sub-Commands)
+- [Help Messages](https://github.com/Kaktushose/jda-commands/wiki/Metadata)
+- [Argument Parsing](https://github.com/Kaktushose/jda-commands/wiki/Argument-Parsing)
+- [Parameter Constraints](https://github.com/Kaktushose/jda-commands/wiki/Parameter-Options)
+- [Permissions](https://github.com/Kaktushose/jda-commands/wiki/Permissions)
+- [GuildSettings](https://github.com/Kaktushose/jda-commands/wiki/GuildSettings)
 
-### Configuration
+### Advanced Configuration
 
-* [CommandSettings](https://github.com/Kaktushose/jda-commands/wiki/CommandSettings)
-* [i18n](https://github.com/Kaktushose/jda-commands/wiki/i18n)
-* [Advanced Configuration](https://github.com/Kaktushose/jda-commands/wiki/Advanced-Configuration)
+- [Type Adapter](https://github.com/Kaktushose/jda-commands/wiki/Type-Adapter)
+- [Own Parameter Constraints](https://github.com/Kaktushose/jda-commands/wiki/Own-Constraints)
+- [Filters](https://github.com/Kaktushose/jda-commands/wiki/Filters)
+- [i18n](https://github.com/Kaktushose/jda-commands/wiki/i18n)
 
 ### Util
 
-* [Automatic Command Documentation](https://github.com/Kaktushose/jda-commands/wiki/Auto-Docs)
-
-
-
-
+- [Automatic Command Documentation](https://github.com/Kaktushose/jda-commands/wiki/Auto-Docs)
+- [Dependency Injection](https://github.com/Kaktushose/jda-commands/wiki/Dependency-Injection)

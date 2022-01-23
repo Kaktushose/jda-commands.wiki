@@ -1,6 +1,6 @@
 # Dependency Injection
 
-Normally, it's very easy to inject dependencies into a class. Just pass in everything you need as  constructor parameters. But since this framework takes care off all command classes and their instances, using the constructor isn't possible anymore. Therefore this framework provides an basic implementation of annotation driven dependency injection. For more complex use cases I recommend using [Guice](https://github.com/google/guice), but for the majority of cases the framework implementation should be sufficient.
+Normally, it's very easy to inject dependencies into a class. Just pass in everything you need as constructor parameters. But since this framework takes care off all command classes and their instances, using the constructor isn't possible anymore. Therefore this framework provides an basic implementation of annotation driven dependency injection. For more complex use cases I recommend using [Guice](https://github.com/google/guice), but for the majority of cases the framework implementation should be sufficient.
 
 ## Add Dependencies to Command Classes
 
@@ -18,7 +18,7 @@ public class Foo {
 
 ## Provide Dependencies
 
-Now you have to make the dependencies available for the framework in order to make them injectable. Inside any class you can define getter methods which must  be annotated with [`@Produces`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/annotations/Produces.html).
+Now you have to make the dependencies available for the framework in order to make them injectable. Inside any class you can define getter methods which must be annotated with [`@Produces`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/annotations/Produces.html).
 
 ```java
 public class BarProvider {
@@ -31,8 +31,4 @@ public class BarProvider {
 }
 ```
 
-Finally you will need to pass an instance of this class to the [`JDACommandsBuilder`](https://kaktushose.github.io/jda-commands/com/github/kaktushose/jda/commands/entities/JDACommandsBuilder.html).
-
-```java
-jdaCommandsBuilder.addProvider(new BarProvider());
-```
+The framework will automatically scan the project for producer methods on startup.
