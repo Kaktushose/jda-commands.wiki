@@ -5,13 +5,13 @@ After the [Setup](https://github.com/Kaktushose/jda-commands/wiki/Setup) is done
 Start the framework by calling:
 
 ```java
-JDACommands.start(jdaInstance);
+JDACommands.start(jdaInstance, Main.class);
 ```
 
 You can also specify package(s) to exclusively scan:
 
 ```java
-JDACommands.start(jdaInstance, "com.example.bot.commands");
+JDACommands.start(jdaInstance, Main.class, "com.example.bot.commands");
 ```
 
 ## Making a simple PingPong Command
