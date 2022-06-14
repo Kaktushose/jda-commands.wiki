@@ -17,6 +17,7 @@ public @interface StartsWith {
 Then, implement the Validator:
 
 ```java
+@Component(annotation = StartsWith.class)
 public class StartsWithValidator implements Validator {
 
     @Override
@@ -27,9 +28,5 @@ public class StartsWithValidator implements Validator {
     }
 }
 ```
+That's it, the Validator is now usable. 
 
-Finally, register the Validator:
-
-```java
-jdaCommands.getValidatorRegistry().register(StartsWith.class, new StartsWithValidator());
-```
