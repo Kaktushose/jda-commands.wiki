@@ -3,6 +3,7 @@
 The default argument parser of this framework supports all primitive data types, the JDA entities `Member`, `User`, `TextChannel` and `Role`. However, you can define additional type adapters:
 
 ```java
+@Component
 public class FooAdapter implements TypeAdapter<Foo> {
 
     @Override
@@ -12,8 +13,3 @@ public class FooAdapter implements TypeAdapter<Foo> {
 }
 ```
 
-Then, you have to register the type adapter:
-
-```java
-jdaCommands.getAdapterRegistry().register(Foo.class, new FooAdapter());
-```
