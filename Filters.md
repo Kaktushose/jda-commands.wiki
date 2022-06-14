@@ -3,25 +3,18 @@
 You can create filters, that can cancel the command execution:
 
 ```java
+@Component(position = FilterPosition.BEFORE_ROUTING)
 public class ExampleFilter implements Filter {
 
     @Override
     public void apply(@NotNull CommandContext context) {
-
         if (condition) {
             context.setCancelled(true);
             context.setErrorMessage(new MessageBuilder().append("Error Message").build());
             return;
         }
-
     }
 }
-```
-
-Register your filter at the jda-commands instance and specify the filter position:
-
-```java
-jdaCommands.getFilterRegistry().register(new ExampleFilter(), FilterRegistry.FilterPosition.BEFORE_ROUTING);
 ```
 
 The following positions are available:
