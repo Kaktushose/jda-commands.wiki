@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This wiki is the documentation for `V3` _(text commands)_! If you're using `V4` _(interactions)_ please refer to the new [documentation](https://kaktushose.github.io/jda-commands/javadocs/latest/)
+
 # Welcome to the jda-commands wiki!
 
 JDA-Commands is a simple yet highly customizable, annotation driven command framework for [JDA](https://github.com/DV8FromTheWorld/JDA). Its focus is strongly oriented towards the reduction of boilerplate code. This goes along with the aim to reduce configuration steps that are needed before startup. Therefore IoC, Dependency Injection and Declarative Programming are the key concepts of this framework.
