@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This wiki is the documentation for `V3` _(text commands)_! If you're using `V4` _(interactions)_ please refer to the new [documentation](https://kaktushose.github.io/jda-commands/javadocs/latest/)
+
 [Home](https://github.com/Kaktushose/jda-commands/wiki)
 
 ### Getting Started
